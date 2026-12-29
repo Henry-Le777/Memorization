@@ -63,6 +63,26 @@ body {
     background-clip: text;
 }
 
+.back-to-chill {
+    margin-left: auto;
+    margin-right: var(--space-lg);
+    padding: 9px 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: var(--transition);
+}
+
+.back-to-chill:hover {
+    border-color: var(--primary-light);
+    color: var(--primary-dark);
+    background: var(--background);
+}
+
 .user-section {
     display: flex;
     align-items: center;
@@ -1087,6 +1107,12 @@ body {
     font-size: 1.4rem;
 }
 
+.back-to-chill {
+    margin-right: var(--space-sm);
+    padding: 8px;
+    font-size: 0.75rem;
+}
+
 .result-score {
     margin-top: 15px;
     text-align: center;
@@ -1804,6 +1830,13 @@ body {
         gap: var(--space-sm);
     }
 
+    .back-to-chill {
+        margin-left: 0;
+        margin-right: 0;
+        padding: 6px;
+        font-size: 0.7rem;
+    }
+
     .menu-button {
         display: block;
     }
@@ -2073,5 +2106,15 @@ body {
 
     .bonus-timer-time {
         font-size: 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .back-to-chill {
+        max-width: 88px;
+        white-space: normal;
+        text-align: center;
+        line-height: 1.15;
+        font-size: 0.65rem;
     }
 }
